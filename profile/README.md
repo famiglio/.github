@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐈‍⬛ famiglio
+<img src="https://raw.githubusercontent.com/famiglio/.github/main/profile/logo.jpg" alt="Famiglio: a line-art raven in front of a violet rune circle" width="100%">
 
 **Every craft needs a familiar.**
 This one maintains your configs, scaffolds your repos, and keeps the lint demons away.
