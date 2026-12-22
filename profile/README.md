@@ -1,9 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/famiglio/.github/main/profile/logo.jpg" alt="Famiglio: a line-art raven in front of a violet rune circle" width="100%">
+<img src="https://raw.githubusercontent.com/famiglio/.github/main/profile/banner.jpg" alt="famiglio: a violet and cyan crow with spread wings, next to the name famiglio and the words &quot;Every craft needs a familiar.&quot;" width="100%">
 
-**Every craft needs a familiar.**
-This one keeps your standards, maintains your configs, and keeps the lint demons away.
+This familiar keeps your standards, maintains your configs, and keeps the lint demons away.
 
 </div>
 
@@ -22,7 +21,7 @@ An AI agent is the same to a developer. Famiglio teaches these familiars their c
 |               <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/owl.jpeg" alt="A green and gold owl" width="64">               | [**cantrips**](https://github.com/famiglio/cantrips)   | Minor spells for your CI/CD pipelines. Reusable GitHub Actions for the Famiglio repositories.                                                             |
 |    <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/phoenix.jpeg" alt="An orange phoenix inside a rune circle" width="64">    | [**rites**](https://github.com/famiglio/rites)         | Reusable rituals. The `rites` CLI checks and syncs versions, configs, skills and standards, and starts releases.                                          |
 |    <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/herald.jpeg" alt="A neon bird that blows a golden trumpet" width="64">    | [**herald**](https://github.com/famiglio/herald)       | The familiar who carries your release tokens. Short-lived GitHub App tokens for a workflow, from its OIDC identity, with no stored secret. _In progress._ |
-|    <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/crow.jpeg" alt="A violet and cyan crow with spread wings" width="64">     | [**famiglio**](https://github.com/famiglio/famiglio)   | Your terminal familiar. A CLI that adopts the rede standards and configures the tools of a repository. _In progress._                                     |
+|                                                                                                                                                       | [**famiglio**](https://github.com/famiglio/famiglio)   | Your terminal familiar. A CLI that adopts the rede standards and configures the tools of a repository. _In progress._                                     |
 |                                                                                                                                                       | [**vuoto**](https://github.com/famiglio/vuoto)         | Cut the noise, clean the void. A CLI and an ESLint plugin that find and fix invisible and unusual Unicode whitespace.                                     |
 
 ## 📜 The formula: [`starter`](https://github.com/famiglio/starter)
