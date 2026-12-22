@@ -1,9 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/famiglio/.github/main/profile/logo.jpg" alt="Famiglio: a line-art raven in front of a violet rune circle" width="100%">
+<img src="https://raw.githubusercontent.com/famiglio/.github/main/profile/banner.jpg" alt="famiglio: a violet and cyan crow with spread wings, next to the name famiglio and the words &quot;Every craft needs a familiar.&quot;" width="100%">
 
-**Every craft needs a familiar.**
-This one keeps your standards, maintains your configs, and keeps the lint demons away.
+This familiar keeps your standards, maintains your configs, and keeps the lint demons away.
 
 </div>
 
