@@ -3,50 +3,45 @@
 <img src="https://raw.githubusercontent.com/famiglio/.github/main/profile/logo.jpg" alt="Famiglio: a line-art raven in front of a violet rune circle" width="100%">
 
 **Every craft needs a familiar.**
-This one maintains your configs, scaffolds your repos, and keeps the lint demons away.
+This one keeps your standards, maintains your configs, and keeps the lint demons away.
 
 </div>
 
 ---
 
-In the old stories, the familiar is the quiet helper at the practitioner's side. It knows the formulas by heart, has the ingredients ready before you ask, and keeps the workbench tidy.
+In the old stories, the familiar, _famiglio_ in Italian, is the quiet helper at the witch's side. It knows the formulas by heart, has the ingredients ready before you ask, and keeps the workbench tidy.
 
-Famiglio does the same for your code. It looks after the shared rules, prepares your new projects, and stays out of your way.
+An AI agent is the same to a developer. Famiglio teaches these familiars their craft, gives them the tools they work with, and stays out of your way.
 
-## 📖 The grimoire: [`spellbook`](https://github.com/famiglio/spellbook)
+## 🔮 The familiars
 
-The book of shared rules, plus the CLIs that cast them. It is a pnpm and Turborepo monorepo.
+|                                                                                                                                                       | Repository                                             | What it does                                                                                                                                              |
+| :---------------------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|    <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/cat.jpeg" alt="A glowing cat with a star on its forehead" width="64">     | [**rede**](https://github.com/famiglio/rede)           | Counsel for humans and agents. The Famiglio standards, and the skills that apply them, as a plugin for Claude Code, Codex, Copilot CLI and other agents.  |
+| <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/spellbook.jpeg" alt="A glowing open spellbook with curly braces" width="64"> | [**spellbook**](https://github.com/famiglio/spellbook) | The grimoire. Shared `@famiglio/*` configs for ESLint, Prettier, TypeScript, CSpell, Commitlint, Git and editors.                                         |
+|               <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/owl.jpeg" alt="A green and gold owl" width="64">               | [**cantrips**](https://github.com/famiglio/cantrips)   | Minor spells for your CI/CD pipelines. Reusable GitHub Actions for the Famiglio repositories.                                                             |
+|    <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/phoenix.jpeg" alt="An orange phoenix inside a rune circle" width="64">    | [**rites**](https://github.com/famiglio/rites)         | Reusable rituals. The `rites` CLI checks and syncs versions, configs, skills and standards, and starts releases.                                          |
+|    <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/herald.jpeg" alt="A neon bird that blows a golden trumpet" width="64">    | [**herald**](https://github.com/famiglio/herald)       | The familiar who carries your release tokens. Short-lived GitHub App tokens for a workflow, from its OIDC identity, with no stored secret. _In progress._ |
+|    <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/crow.jpeg" alt="A violet and cyan crow with spread wings" width="64">     | [**famiglio**](https://github.com/famiglio/famiglio)   | Your terminal familiar. A CLI that adopts the rede standards and configures the tools of a repository. _In progress._                                     |
+|                                                                                                                                                       | [**vuoto**](https://github.com/famiglio/vuoto)         | Cut the noise, clean the void. A CLI and an ESLint plugin that find and fix invisible and unusual Unicode whitespace.                                     |
 
-| Package                         | What it does                                                                         |
-| ------------------------------- | ------------------------------------------------------------------------------------ |
-| `@famiglio/sbx`                 | The `spellbookx` (`sbx`) CLI. `sbx init` sets up the configs in a project.           |
-| `@famiglio/eslint-plugin`       | ESLint flat configs for JavaScript, TypeScript, JSON, Markdown, CSS, shell and more. |
-| `@famiglio/prettier-config`     | Prettier rules and plugins, with configs for Astro, Svelte, Tailwind CSS and more.   |
-| `@famiglio/typescript-config`   | `tsconfig` presets for Node.js, React, Vite, Next.js, Astro and more.                |
-| `@famiglio/cspell-config`       | CSpell configuration for code and docs in five languages.                            |
-| `@famiglio/commitlint-config`   | Commitlint rules for Conventional Commits with workspace package scopes.             |
-| `@famiglio/cz-config`           | czg prompt for writing Conventional Commits with workspace package scopes.           |
-| `@famiglio/editorconfig`        | EditorConfig file with the indentation and line rules of the spellbook configs.      |
-| `@famiglio/vscode-config`       | VS Code settings and extension recommendations for the spellbook configs.            |
-| `@famiglio/vuoto`               | The `vuoto` CLI: finds and fixes invisible and unusual Unicode whitespace.           |
-| `@famiglio/eslint-plugin-vuoto` | ESLint rules that report and fix invisible and unusual Unicode whitespace.           |
-| `@famiglio/drpx`                | The `drpx` CLI: versions, tags and publishes packages to npm and JSR.                |
-| `@famiglio/shared-spells`       | Shared ignore patterns, import groups, commit types and workspace discovery.         |
+## 📜 The formula: [`starter`](https://github.com/famiglio/starter)
 
-## 📜 The formulas: templates
+Start from a ready repository instead of an empty folder. The template has the basic files of the standards from the first commit, in any language.
 
-Start from a ready project instead of an empty folder.
-
-| Repository                                                           | Role       | What you get                                                  |
-| -------------------------------------------------------------------- | ---------- | ------------------------------------------------------------- |
-| [`template-single`](https://github.com/famiglio/template-single)     | The scroll | A single-repo project with `spellbookx` already configured.   |
-| [`template-monorepo`](https://github.com/famiglio/template-monorepo) | The tome   | Turborepo and pnpm workspaces, wired up with the whole suite. |
+```sh
+gh repo create "<owner>/<name>" --private --template famiglio/starter --clone
+```
 
 ## ⚡ Summon it
 
+Teach your agent the Famiglio standards. For Claude Code:
+
 ```sh
-npx @famiglio/sbx init
+claude plugin install rede --marketplace famiglio/rede
 ```
+
+The [rede README](https://github.com/famiglio/rede#use-them-in-your-project) shows the steps for the other agents.
 
 ## 🤝 Join the coven
 
