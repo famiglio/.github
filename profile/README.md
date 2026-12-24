@@ -24,14 +24,6 @@ An AI agent is the same to a developer. Famiglio teaches these familiars their c
 |      <img src="https://raw.githubusercontent.com/famiglio/.github/main/assets/rat.jpeg" alt="A glowing rat with a star on its chest" width="64">      | [**famiglio**](https://github.com/famiglio/famiglio)   | Your terminal familiar. A CLI that adopts the rede standards and configures the tools of a repository. _In progress._                                     |
 |                                                                                                                                                       | [**vuoto**](https://github.com/famiglio/vuoto)         | Cut the noise, clean the void. A CLI and an ESLint plugin that find and fix invisible and unusual Unicode whitespace.                                     |
 
-## 📜 The formula: [`starter`](https://github.com/famiglio/starter)
-
-Start from a ready repository instead of an empty folder. The template has the basic files of the standards from the first commit, in any language.
-
-```sh
-gh repo create "<owner>/<name>" --private --template famiglio/starter --clone
-```
-
 ## ⚡ Summon it
 
 Teach your agent the Famiglio standards. For Claude Code:
